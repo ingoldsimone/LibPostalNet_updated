@@ -48,7 +48,7 @@ namespace LibPostalConsole
                 Console.WriteLine(s);
             }
             
-            // Teardown (only called once at the end of your program)
+            // Teardown (only called once at the end of the program)
             libpostal.LibpostalTeardown();
             libpostal.LibpostalTeardownParser();
             libpostal.LibpostalTeardownLanguageClassifier();
